@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <rect width="1200" height="750" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="1152" height="702" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="56" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#0F172A">Members</text>
+  <text x="164" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748B">Search members, enrol tiers, and adjust loyalty balances</text>
+  <rect x="1064" y="52" width="80" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="1104" y="72" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#0F172A">Refresh</text>
+
+  <rect x="56" y="108" width="1088" height="84" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <line x1="328" y1="108" x2="328" y2="192" stroke="#E2E8F0"/>
+  <line x1="600" y1="108" x2="600" y2="192" stroke="#E2E8F0"/>
+  <line x1="872" y1="108" x2="872" y2="192" stroke="#E2E8F0"/>
+  <text x="80" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">Total members</text>
+  <text x="80" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#0F172A">5</text>
+  <text x="352" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">Active tiers</text>
+  <text x="352" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#0F172A">3</text>
+  <text x="624" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">Active subscriptions</text>
+  <text x="624" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#0F172A">2</text>
+  <text x="896" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">Past due</text>
+  <text x="896" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#B45309">1</text>
+
+  <rect x="56" y="216" width="690" height="36" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="72" y="239" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#94A3B8">Search member name, email, or phone...</text>
+  <rect x="760" y="216" width="70" height="36" rx="6" fill="#F1F5F9" stroke="#0F172A"/>
+  <text x="795" y="239" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#0F172A">All</text>
+  <rect x="840" y="216" width="100" height="36" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="890" y="239" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">With tier</text>
+  <rect x="950" y="216" width="90" height="36" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="995" y="239" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">No tier</text>
+  <rect x="1050" y="216" width="94" height="36" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="1097" y="239" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">Past due</text>
+
+  <rect x="56" y="276" width="1088" height="408" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="56" y="276" width="1088" height="42" rx="8" fill="#F8FAFC"/>
+  <line x1="56" y1="318" x2="1144" y2="318" stroke="#E2E8F0"/>
+  <text x="80" y="302" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">MEMBER</text>
+  <text x="340" y="302" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">TIER</text>
+  <text x="540" y="302" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">POINTS &amp; STAMPS</text>
+  <text x="760" y="302" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">SUBSCRIPTION</text>
+  <text x="910" y="302" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">BILLING SOURCE</text>
+
+  <text x="80" y="362" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Amy Cheung</text>
+  <rect x="340" y="344" width="90" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="385" y="360" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Gold VIP</text>
+  <text x="540" y="362" font-family="monospace" font-size="13" fill="#0F172A">1,240 pts · 8 stamps</text>
+  <rect x="760" y="344" width="72" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="796" y="360" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#047857">Active</text>
+  <rect x="910" y="344" width="124" height="24" rx="12" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="972" y="360" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1D4ED8">Provider (Stripe)</text>
+  <line x1="56" y1="392" x2="1144" y2="392" stroke="#F1F5F9"/>
+
+  <text x="80" y="436" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Benny Ho</text>
+  <rect x="340" y="418" width="106" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="393" y="434" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Silver Studio</text>
+  <text x="540" y="436" font-family="monospace" font-size="13" fill="#0F172A">420 pts · 4 stamps</text>
+  <rect x="760" y="418" width="78" height="24" rx="12" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text x="799" y="434" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#B45309">Past due</text>
+  <rect x="910" y="418" width="76" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="948" y="434" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">Manual</text>
+  <line x1="56" y1="466" x2="1144" y2="466" stroke="#F1F5F9"/>
+
+  <text x="80" y="510" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Chloe Ng</text>
+  <rect x="340" y="492" width="106" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="393" y="508" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#334155">Silver Studio</text>
+  <text x="540" y="510" font-family="monospace" font-size="13" fill="#0F172A">610 pts · 9 stamps</text>
+  <rect x="760" y="492" width="72" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="796" y="508" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#047857">Active</text>
+  <rect x="910" y="492" width="76" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="948" y="508" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">Manual</text>
+</svg>

@@ -1,0 +1,52 @@
+{
+  "contract": "app-chat/v1",
+  "app": "memberships",
+  "contexts": [
+    {
+      "id": "members",
+      "label": "Members",
+      "prompts": [
+        "Find members with past-due subscriptions or expiring benefits",
+        "Summarize tier distribution and active loyalty balances"
+      ],
+      "record": {
+        "label": "Member",
+        "prompts": [
+          "Inspect this member's current tier, loyalty points, stamps, and recent audit activity",
+          "Prepare a goodwill loyalty adjustment reason for review"
+        ]
+      }
+    },
+    {
+      "id": "tiers",
+      "label": "Tiers & Rewards",
+      "prompts": [
+        "Compare member counts across free and paid tiers",
+        "Check active loyalty reward schemes eligible to issue"
+      ]
+    },
+    {
+      "id": "subscriptions",
+      "label": "Subscriptions",
+      "prompts": [
+        "List past-due manual subscriptions that need follow-up",
+        "Distinguish manual plans from provider-billed recurring subscriptions"
+      ],
+      "record": {
+        "label": "Subscription",
+        "prompts": [
+          "Check billing source and period end before pausing or cancelling",
+          "Verify whether renewal is managed manually or by a payment gateway"
+        ]
+      }
+    },
+    {
+      "id": "activity",
+      "label": "Activity",
+      "prompts": [
+        "Review recent loyalty point credits and reward issuances",
+        "Check recent subscription lifecycle audit events"
+      ]
+    }
+  ]
+}

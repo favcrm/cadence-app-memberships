@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <rect width="1200" height="750" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="1152" height="702" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="56" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#0F172A">Subscriptions</text>
+  <text x="218" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748B">Recurring manual and provider-billed plans</text>
+  <rect x="900" y="52" width="152" height="32" rx="6" fill="#18181B"/>
+  <text x="976" y="72" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF">+ Manual subscription</text>
+  <rect x="1064" y="52" width="80" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="1104" y="72" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#0F172A">Refresh</text>
+
+  <rect x="56" y="108" width="1088" height="340" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="56" y="108" width="1088" height="42" rx="8" fill="#F8FAFC"/>
+  <line x1="56" y1="150" x2="1144" y2="150" stroke="#E2E8F0"/>
+  <text x="80" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">MEMBER</text>
+  <text x="310" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">TIER</text>
+  <text x="500" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">AMOUNT</text>
+  <text x="680" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">PERIOD END</text>
+  <text x="840" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">BILLING SOURCE</text>
+  <text x="1020" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">STATUS</text>
+
+  <text x="80" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Amy Cheung</text>
+  <text x="310" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Gold VIP</text>
+  <text x="500" y="196" font-family="monospace" font-size="14" fill="#0F172A">HK$680</text>
+  <text x="680" y="196" font-family="monospace" font-size="13" fill="#475569">2027-01-12</text>
+  <rect x="840" y="178" width="124" height="24" rx="12" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="902" y="194" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1D4ED8">Provider (Stripe)</text>
+  <rect x="1020" y="178" width="72" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="1056" y="194" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#047857">Active</text>
+  <line x1="56" y1="226" x2="1144" y2="226" stroke="#F1F5F9"/>
+
+  <text x="80" y="272" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Benny Ho</text>
+  <text x="310" y="272" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Silver Studio</text>
+  <text x="500" y="272" font-family="monospace" font-size="14" fill="#0F172A">HK$380</text>
+  <text x="680" y="272" font-family="monospace" font-size="13" fill="#475569">2026-12-05</text>
+  <rect x="840" y="254" width="76" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="878" y="270" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">Manual</text>
+  <rect x="1020" y="254" width="78" height="24" rx="12" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text x="1059" y="270" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#B45309">Past due</text>
+
+  <rect x="56" y="480" width="1088" height="200" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="84" y="520" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#0F172A">Subscription Guardrails</text>
+  <text x="84" y="556" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">• Manual plans can be paused and resumed cleanly from Cadence with autoRenew = false.</text>
+  <text x="84" y="586" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">• Provider-billed plans (Stripe) keep billing pauses inside Stripe; cancellation schedules at period end.</text>
+  <text x="84" y="616" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">• CRM records remain separate without duplicate database synchronization.</text>
+</svg>

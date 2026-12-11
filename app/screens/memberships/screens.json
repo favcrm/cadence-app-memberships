@@ -1,0 +1,116 @@
+{
+  "contract": "app-screens/v2",
+  "app": "memberships",
+  "entry": "client.js",
+  "startup": [
+    "runtime.js",
+    "client.js"
+  ],
+  "assets": [
+    {
+      "name": "runtime.js",
+      "media_type": "text/javascript",
+      "size": 191029,
+      "sha256": "sha256:782b6cdc4436d335b517de36910e4c904cb73bf2db2e44c4edce11e25164f784"
+    },
+    {
+      "name": "client.js",
+      "media_type": "text/javascript",
+      "size": 117957,
+      "sha256": "sha256:904bd9fcfd3b9ba946d724b4fb0bc7d594c5c8f1bfc018c184f75f4b78ca1ea1"
+    },
+    {
+      "name": "memberships.css",
+      "media_type": "text/css",
+      "size": 28268,
+      "sha256": "sha256:40259ab27d3966afa7366c162d6ff29e3022e469c929ad1df265d540a1060e1e"
+    }
+  ],
+  "provenance": {
+    "source_digest": "sha256:aa5f2cc60e88803b8decd7e3c07b0d44b3529c83551c8420605a571a99ac2716",
+    "sdk_digest": "sha256:fd65c974511e63b3996e9fa7e438fb4e39df5f508d11636116ef150fcc123e35",
+    "toolchain_digest": "sha256:e21cfc8222db408abe6ba5a482520639d9cf4b96481c19aff4b4246af8a65e42"
+  },
+  "host_contract": "screen-records.v1",
+  "may": [
+    "records.call"
+  ],
+  "tools": {},
+  "operations": [
+    "mcp.connections.list",
+    "mcp.connect",
+    "mcp.call",
+    "mcp.write",
+    "screen.route.patch"
+  ],
+  "navigation": {
+    "section_query": "memberships",
+    "default_section": "members",
+    "sections": [
+      {
+        "id": "members",
+        "label": "Members",
+        "i18n": {
+          "zh-TW": {
+            "label": "會員名單"
+          }
+        }
+      },
+      {
+        "id": "tiers",
+        "label": "Tiers & Rewards",
+        "i18n": {
+          "zh-TW": {
+            "label": "等級與獎賞"
+          }
+        }
+      },
+      {
+        "id": "subscriptions",
+        "label": "Subscriptions",
+        "i18n": {
+          "zh-TW": {
+            "label": "週期會籍"
+          }
+        }
+      },
+      {
+        "id": "activity",
+        "label": "Activity",
+        "i18n": {
+          "zh-TW": {
+            "label": "操作紀錄"
+          }
+        }
+      }
+    ]
+  },
+  "views": [
+    {
+      "id": "member",
+      "label": {
+        "en": "Member by id",
+        "zh-TW": "指定會員"
+      },
+      "section": "members",
+      "params": {
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "id": "subscription",
+      "label": {
+        "en": "Subscription by id",
+        "zh-TW": "指定會籍"
+      },
+      "section": "subscriptions",
+      "params": {
+        "id": {
+          "type": "string"
+        }
+      }
+    }
+  ]
+}
