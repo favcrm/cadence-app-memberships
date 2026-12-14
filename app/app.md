@@ -1,7 +1,7 @@
 ---
 app: memberships
 title: Memberships & Loyalty
-version: '0.1.0'
+version: '0.1.1'
 summary: Manage membership tiers, loyalty points and stamps, reward schemes, and recurring subscriptions through your connected FavCRM account.
 needs:
   connections: []
@@ -19,13 +19,16 @@ listing:
     - Search member profiles and inspect live tier, points, and stamp balances
     - Enrol free tiers safely and enforce explicit provider payment checks on paid tiers
     - Award points or stamps with mandatory audit reasons and issue reward vouchers to members
-    - Track manual versus provider-billed subscriptions with safe pause, resume, and period-end cancel previews
+    - Track manual and Stripe-billed subscriptions with safe pause, resume, and cancel previews
   screenshots:
     - file: assets/screenshot-members.svg
-      caption: Members overview with loyalty balances, tier tags, and billing source badges
+      caption: Members overview with balances, tiers, and billing badges
     - file: assets/screenshot-subscriptions.svg
-      caption: Recurring subscriptions distinguishing manual records from Stripe-billed plans
+      caption: Manual vs Stripe-billed recurring subscriptions overview
   changes:
+    - version: '0.1.1'
+      notes:
+        - Align catalogue listing captions and capability bullets with schema limits
     - version: '0.1.0'
       notes:
         - Initial Powered by FavCRM release with members, tiers, reward schemes, audit activity, and subscription guardrails
