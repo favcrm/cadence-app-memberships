@@ -16,8 +16,8 @@
     {
       "name": "client.js",
       "media_type": "text/javascript",
-      "size": 117957,
-      "sha256": "sha256:904bd9fcfd3b9ba946d724b4fb0bc7d594c5c8f1bfc018c184f75f4b78ca1ea1"
+      "size": 118206,
+      "sha256": "sha256:d3d10b9799c893aa8deebdb91cdfb51f5c5e2015d049a3762150caab0d42a61c"
     },
     {
       "name": "memberships.css",
@@ -27,7 +27,7 @@
     }
   ],
   "provenance": {
-    "source_digest": "sha256:a4927a16527e31ec75520245c3cac2d9e3c28294fc41265795cd47a96157eaac",
+    "source_digest": "sha256:2a9c2546747c6fe7ce81c8fa805c17c49ce2a77a12d6e4f768de3644e2cb9477",
     "sdk_digest": "sha256:fd65c974511e63b3996e9fa7e438fb4e39df5f508d11636116ef150fcc123e35",
     "toolchain_digest": "sha256:e21cfc8222db408abe6ba5a482520639d9cf4b96481c19aff4b4246af8a65e42"
   },

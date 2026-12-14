@@ -61,10 +61,26 @@ export function hasMembershipsReadScope(connection: McpConnectionSummary | null)
   return scopes.includes("membership:read") && scopes.includes("contacts:read");
 }
 
-export function hasMembershipsWriteScope(connection: McpConnectionSummary | null): boolean {
+export function hasLoyaltyReadScope(connection: McpConnectionSummary | null): boolean {
   if (!connection || connection.status !== "active") return false;
   const scopes = Array.isArray(connection.oauth_scopes) ? connection.oauth_scopes : [];
-  return scopes.includes("membership:write") && scopes.includes("loyalty:write");
+  return scopes.includes("loyalty:read");
+}
+
+export function hasMembershipWriteScope(connection: McpConnectionSummary | null): boolean {
+  if (!connection || connection.status !== "active") return false;
+  const scopes = Array.isArray(connection.oauth_scopes) ? connection.oauth_scopes : [];
+  return scopes.includes("membership:write");
+}
+
+export function hasLoyaltyWriteScope(connection: McpConnectionSummary | null): boolean {
+  if (!connection || connection.status !== "active") return false;
+  const scopes = Array.isArray(connection.oauth_scopes) ? connection.oauth_scopes : [];
+  return scopes.includes("loyalty:write");
+}
+
+export function hasMembershipsWriteScope(connection: McpConnectionSummary | null): boolean {
+  return hasMembershipWriteScope(connection) && hasLoyaltyWriteScope(connection);
 }
 
 export function isManualSubscription(sub: Pick<SubscriptionItem, "provider" | "autoRenew">): boolean {

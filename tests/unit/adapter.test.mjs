@@ -8,6 +8,9 @@ import {
   formatMoney,
   hasMembershipsReadScope,
   hasMembershipsWriteScope,
+  hasLoyaltyReadScope,
+  hasMembershipWriteScope,
+  hasLoyaltyWriteScope,
   isManualSubscription,
   isModuleDisabledError,
   isPaymentRequiredError,
@@ -44,8 +47,30 @@ function fakeHostCall(runner) {
 describe("Memberships & Loyalty MCP adapter & domain helpers", () => {
   test("scope helpers and connection resolution respect read vs write boundaries", () => {
     expect(hasMembershipsReadScope(SYNTHETIC_CONNECTION_READ_ONLY)).toBe(true);
+    expect(hasLoyaltyReadScope(SYNTHETIC_CONNECTION_READ_ONLY)).toBe(true);
     expect(hasMembershipsWriteScope(SYNTHETIC_CONNECTION_READ_ONLY)).toBe(false);
+    expect(hasMembershipWriteScope(SYNTHETIC_CONNECTION_READ_ONLY)).toBe(false);
+    expect(hasLoyaltyWriteScope(SYNTHETIC_CONNECTION_READ_ONLY)).toBe(false);
     expect(hasMembershipsWriteScope(SYNTHETIC_CONNECTION_FULL)).toBe(true);
+    expect(hasMembershipWriteScope(SYNTHETIC_CONNECTION_FULL)).toBe(true);
+    expect(hasLoyaltyWriteScope(SYNTHETIC_CONNECTION_FULL)).toBe(true);
+
+    const membershipOnlyWrite = {
+      ...SYNTHETIC_CONNECTION_READ_ONLY,
+      oauth_scopes: ["contacts:read", "membership:read", "membership:write"],
+    };
+    expect(hasLoyaltyReadScope(membershipOnlyWrite)).toBe(false);
+    expect(hasMembershipWriteScope(membershipOnlyWrite)).toBe(true);
+    expect(hasLoyaltyWriteScope(membershipOnlyWrite)).toBe(false);
+    expect(hasMembershipsWriteScope(membershipOnlyWrite)).toBe(false);
+
+    const loyaltyOnlyWrite = {
+      ...SYNTHETIC_CONNECTION_READ_ONLY,
+      oauth_scopes: ["contacts:read", "membership:read", "loyalty:read", "loyalty:write"],
+    };
+    expect(hasMembershipWriteScope(loyaltyOnlyWrite)).toBe(false);
+    expect(hasLoyaltyWriteScope(loyaltyOnlyWrite)).toBe(true);
+    expect(hasMembershipsWriteScope(loyaltyOnlyWrite)).toBe(false);
 
     expect(resolveFavCrmConnection([]).state).toBe("unconnected");
     expect(

@@ -4,7 +4,9 @@ import { scopeError, useCanvasReadOnly, useScope } from "../../bridge/scope";
 import { clientFor } from "../../bridge/services";
 import {
   createFavcrmMcpAdapter,
+  hasLoyaltyWriteScope,
   hasMembershipsWriteScope,
+  hasMembershipWriteScope,
   isModuleDisabledError,
   type ConnectionTarget,
 } from "../../domain/favcrm-mcp-adapter";
@@ -98,7 +100,7 @@ function Mounted() {
       const [mList, tList, rList, aList] = await Promise.all([
         adapter.searchMembers(target),
         adapter.listTiers(target),
-        adapter.listRewardSchemes(target),
+        adapter.listRewardSchemes(target).catch(() => [] as RewardSchemeItem[]),
         adapter.listAuditLogs(target).catch(() => [] as AuditLogItem[]),
       ]);
       setMembers(mList);
@@ -141,10 +143,14 @@ function Mounted() {
   const section = snapshot.route.section ?? "members";
   const meta = t.sections[section];
   const canConnect = snapshot.actions.includes("mcp.connect");
-  const canWrite =
+  const canWriteMembership =
     !canvas &&
     snapshot.actions.includes("mcp.write") &&
-    hasMembershipsWriteScope(connState?.connection ?? null);
+    hasMembershipWriteScope(connState?.connection ?? null);
+  const canWriteLoyalty =
+    !canvas &&
+    snapshot.actions.includes("mcp.write") &&
+    hasLoyaltyWriteScope(connState?.connection ?? null);
 
   const connTarget: ConnectionTarget | null = connState?.connection
     ? { id: connState.connection.id, revision: connState.connection.revision }
@@ -223,12 +229,12 @@ function Mounted() {
           <div className="mb-subtitle">{meta.subtitle}</div>
         </div>
         <div className="mb-actions">
-          {section === "subscriptions" && !subscriptionsDisabled && canWrite && (
+          {section === "subscriptions" && !subscriptionsDisabled && canWriteMembership && (
             <Button variant="primary" size="sm" onClick={() => setCreateSubOpen(true)}>
               {t.subscriptions.createManualButton}
             </Button>
           )}
-          {section === "tiers" && schemes.length > 0 && canWrite && (
+          {section === "tiers" && schemes.length > 0 && canWriteLoyalty && (
             <Button
               variant="primary"
               size="sm"
@@ -255,7 +261,8 @@ function Mounted() {
           member={detailMember}
           tiers={tiers}
           subscriptions={subscriptions}
-          canWrite={canWrite}
+          canWriteMembership={canWriteMembership}
+          canWriteLoyalty={canWriteLoyalty}
           onClose={() => setDetailMember(null)}
           onMutated={refreshAll}
           onOpenSubscription={(sub) => {
@@ -270,7 +277,7 @@ function Mounted() {
           adapter={adapter}
           connection={connTarget}
           subscription={detailSubscription}
-          canWrite={canWrite}
+          canWrite={canWriteMembership}
           onClose={() => setDetailSubscription(null)}
           onMutated={refreshAll}
         />

@@ -35,7 +35,8 @@ export function MemberDetailDrawer({
   member,
   tiers,
   subscriptions,
-  canWrite,
+  canWriteMembership,
+  canWriteLoyalty,
   onClose,
   onMutated,
   onOpenSubscription,
@@ -45,7 +46,8 @@ export function MemberDetailDrawer({
   member: MemberSummary;
   tiers: MembershipTierItem[];
   subscriptions: SubscriptionItem[];
-  canWrite: boolean;
+  canWriteMembership: boolean;
+  canWriteLoyalty: boolean;
   onClose: () => void;
   onMutated: () => Promise<void>;
   onOpenSubscription: (sub: SubscriptionItem) => void;
@@ -93,7 +95,7 @@ export function MemberDetailDrawer({
 
   const handleEnrol = async (e: FormEvent) => {
     e.preventDefault();
-    if (!canWrite || busy) return;
+    if (!canWriteMembership || busy) return;
     setBusy(true);
     setErr(null);
     setOkMsg(null);
@@ -121,7 +123,7 @@ export function MemberDetailDrawer({
 
   const handleAward = async (e: FormEvent) => {
     e.preventDefault();
-    if (!canWrite || busy) return;
+    if (!canWriteLoyalty || busy) return;
     setErr(null);
     setOkMsg(null);
     if (!Number.isFinite(numAmount) || numAmount <= 0) {
@@ -209,7 +211,7 @@ export function MemberDetailDrawer({
                       id={c.id}
                       value={targetTierId}
                       onChange={setTargetTierId}
-                      disabled={!canWrite || busy || tiers.length === 0}
+                      disabled={!canWriteMembership || busy || tiers.length === 0}
                       options={tiers.map((tr) => ({
                         value: tr.id,
                         label:
@@ -220,7 +222,7 @@ export function MemberDetailDrawer({
                     />
                   )}
                 </Field>
-                <Button type="submit" variant="primary" size="sm" disabled={!canWrite || busy}>
+                <Button type="submit" variant="primary" size="sm" disabled={!canWriteMembership || busy}>
                   {t.drawer.enrolButton}
                 </Button>
               </form>
@@ -238,7 +240,7 @@ export function MemberDetailDrawer({
                       id={c.id}
                       value={creditField}
                       onChange={(v) => setCreditField(v as LoyaltyUnit)}
-                      disabled={!canWrite || busy}
+                      disabled={!canWriteLoyalty || busy}
                       options={[
                         { value: "points", label: t.drawer.pointsOption },
                         { value: "stamps", label: t.drawer.stampsOption },
@@ -255,7 +257,7 @@ export function MemberDetailDrawer({
                       min={1}
                       max={50000}
                       value={amount}
-                      disabled={!canWrite || busy}
+                      disabled={!canWriteLoyalty || busy}
                       onChange={(e) => setAmount(e.target.value)}
                     />
                   )}
@@ -267,7 +269,7 @@ export function MemberDetailDrawer({
                       className="field"
                       type="text"
                       value={reason}
-                      disabled={!canWrite || busy}
+                      disabled={!canWriteLoyalty || busy}
                       placeholder={t.drawer.reasonPlaceholder}
                       onChange={(e) => setReason(e.target.value)}
                     />
@@ -280,7 +282,7 @@ export function MemberDetailDrawer({
                     {creditField === "points" ? t.drawer.pointsOption : t.drawer.stampsOption}
                   </strong>
                 </p>
-                <Button type="submit" variant="primary" size="sm" disabled={!canWrite || busy}>
+                <Button type="submit" variant="primary" size="sm" disabled={!canWriteLoyalty || busy}>
                   {t.drawer.awardButton}
                 </Button>
               </form>
