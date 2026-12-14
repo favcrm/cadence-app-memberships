@@ -426,7 +426,7 @@ export function createFavcrmMcpAdapter(call: HostCall) {
       }
     },
 
-    async startConnect(section: Section, writeScopes = false, connectionId?: string | null) {
+    async startConnect(section: Section, writeScopes = false, _connectionId?: string | null) {
       const scopes = writeScopes
         ? [...FAVCRM_MEMBERSHIPS_SCOPES]
         : [...FAVCRM_MEMBERSHIPS_READ_SCOPES];
@@ -437,7 +437,6 @@ export function createFavcrmMcpAdapter(call: HostCall) {
           name: FAVCRM_CONNECTION_NAME,
           required_scopes: scopes,
           section,
-          ...(connectionId ? { connection_id: connectionId } : {}),
         },
         { keepAliveOnForbidden: true },
       );

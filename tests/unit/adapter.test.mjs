@@ -163,4 +163,19 @@ describe("Memberships & Loyalty MCP adapter & domain helpers", () => {
     expect(filterSubscriptions(subs, "active").length).toBe(2);
     expect(filterAuditLogs(logs, "loyalty").length).toBe(1);
   });
+
+  test("startConnect omits connection_id when requesting required_scopes for step-up OAuth", async () => {
+    const hostCall = fakeHostCall(createSyntheticMembershipsAdapter());
+    const adapter = createFavcrmMcpAdapter(hostCall);
+    await adapter.startConnect("members", true, "conn_mcp_existing");
+
+    const connectCall = hostCall.calls.find((c) => c.verb === "mcp.connect");
+    expect(connectCall).toBeDefined();
+    expect(connectCall.args.endpoint_url).toBe(FAVCRM_PUBLIC_MCP_ENDPOINT);
+    expect(connectCall.args.name).toBe("FavCRM");
+    expect(connectCall.args.section).toBe("members");
+    expect(connectCall.args.required_scopes).toContain("membership:write");
+    expect(connectCall.args.required_scopes).toContain("loyalty:write");
+    expect(connectCall.args.connection_id).toBeUndefined();
+  });
 });

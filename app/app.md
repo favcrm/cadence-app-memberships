@@ -1,7 +1,7 @@
 ---
 app: memberships
 title: Memberships & Loyalty
-version: '0.1.3'
+version: '0.1.4'
 summary: Manage membership tiers, loyalty points and stamps, reward schemes, and recurring subscriptions through your connected FavCRM account.
 needs:
   connections: []
@@ -26,6 +26,9 @@ listing:
     - file: assets/screenshot-subscriptions.svg
       caption: Manual vs Stripe-billed recurring subscriptions overview
   changes:
+    - version: '0.1.4'
+      notes:
+        - Fix write-scope OAuth step-up to omit connection_id when sending required_scopes
     - version: '0.1.3'
       notes:
         - Degrade gracefully when loyalty scopes are omitted and gate membership vs loyalty writes independently
